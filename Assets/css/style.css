@@ -1,0 +1,221 @@
+
+
+
+.temple{
+    display:flex;
+    justify-content:space-evenly;
+
+}
+.galaxy{
+    display: flex;
+    justify-content: center;
+    background-color: darkblue;
+    text-align: center;
+}
+.god{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+.heavy{
+    position: absolute;
+}
+.trump{
+    position: relative;
+    display: flex;
+    justify-content: center;
+
+}
+.king{
+    margin-left: 30px;
+    padding: 70px;
+}
+.iran{
+    margin-left: 30px;
+    color: aliceblue;
+
+}
+.stupid{
+
+    list-style-type: circle;
+
+}
+li::marker{
+    color: yellow;
+}
+.yellow{
+    border-color: red; 
+    border-radius: 25px;
+    box-shadow: 30px;
+    border: 8px solid orangered;
+    padding: 10px;
+    
+}
+.red{
+    background: none;
+    border-radius: 25px;
+    box-shadow: 35px;
+    border: 1px solid white;
+    padding: 5px;
+}
+.white{
+    background: none;
+    border-radius: 25px;
+    box-shadow: 35px;
+    border: 1px solid white;
+    padding: 5px;
+    width: 100px;
+}
+.left{
+    margin-top: 20px;
+    gap: 50px;
+   }
+   nav{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+   }
+   nav>ul{
+    display: contents;
+    justify-content: space-evenly;
+   }
+   nav>ul>li{
+    list-style-type: none;
+    font-weight: 800;
+   }
+   a{
+    text-decoration: none;
+    color: black;
+   }
+   nav>button{
+    background:orange;
+    border-radius: 40px;
+    border: none;
+    padding: 10px 20px 10px 10px;
+   }
+   nav>button>span{
+    background-color: white;
+    border-radius: 10px;
+    padding: 5px 10px;
+
+   }
+  .inside{
+    position: absolute;
+  }
+  .mouse{
+    position: relative;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100vh;
+  }
+  .two>form{
+    display: flex;
+    flex-direction: column;
+  }
+  .two>form>select,input{
+    width:200px;
+    height:5vh;
+    margin-top: 3px;
+    margin-bottom: 5px;
+  }
+  .two{
+    border: 2px solid yellow;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 200px;
+  }
+  .one{
+    margin-bottom: 200px;
+  }
+  .two>form>button{
+    background: orange;
+    border:none;
+    border-radius: 30px;
+    padding:10px 5px 10px;
+  }
+  .two>form>button>span{
+    background: white;
+    border-radius: 10px;
+    padding:5px;
+  }
+ .light{
+    background: orange;
+    padding: 10px;
+    margin-left: 75px;
+    margin-right: 175px;
+    margin-top: 10px;
+ }
+.seperation{
+    display:flex;
+    justify-content: space-center;
+    margin-left: 140px;
+    gap: 80px;
+}
+.blue{
+    text-align: center;
+    background-color: blue;
+    color: aliceblue;
+    height: 90vh;
+    
+}
+.black{
+    margin-left:300px;
+    background-color: blueviolet;
+    margin-right: 300px;
+    padding: 30px;
+    border-radius: 40px;
+    margin-top: 30px;
+    color: whitesmoke;
+    font-weight: 200px;
+    height: 40vh;
+}
+.slide>img{
+    border-radius: 45px;
+}
+.photo{
+    display: flex;
+    justify-content: none;
+    gap: 20px;
+}
+.black>div>h1,h3,h4{
+  text-align:left;
+}
+.modern{
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+}
+
+.modern>div>p{
+    font-family: 'inter';
+}
+.slide>.best{
+  text-align: left;
+}
+.colums{
+    display: flex;
+    justify-content: space-evenly;
+}
+.run{
+
+    position: absolute;
+}
+.fast{
+    position: relative;
+    text-align: center;
+    color: aliceblue;
+}
+.wow{
+    border: 4px solid orange;
+    border-radius: 50px;
+    padding: 10px;
+    background-color: white;
+}
+.hero>ul>li{
+    list-style-type: circle;
+}
+

@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Assets/css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+    nav{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+   }
+   nav>ul{
+    display: contents;
+    justify-content: space-evenly;
+   }
+   nav>ul>li{
+    list-style-type: none;
+    font-weight: 500;
+   }
+   a{
+    text-decoration: none;
+    color: black;
+   }
+   nav>button{
+    background:orange;
+    border-radius: 40px;
+    border: none;
+    padding: 10px 20px 10px 10px;
+   }
+   nav>button>span{
+    background-color: white;
+    border-radius: 10px;
+    padding: 5px 10px;
+   }
+   .images{
+    position: absolute;
+   }
+   .pictures{
+    position: relative;
+    text-align: center;
+    margin-top:120px;
+   }
+   .pictures>h2{
+    font-size: 50px;
+   }
+   .form{
+    margin-top: 200px;
+   }
+   select{
+    width: 200px;
+    padding: 10px;
+    border-radius: 10px;  
+    border: none; 
+    background: whitesmoke;
+   }
+   textarea{
+    width:90%;
+    height: 120px;
+    border-radius: 8px;
+    padding: 12px;
+    border: none;
+    background: whitesmoke;
+   }
+   .form{
+    border: 4px solid whitesmoke;
+    margin-left: 700px;
+    padding: 15px;
+    margin-top: -510px;
+    margin-right: 60px;
+   }
+   .ocean{
+    display: flex;
+    flex-direction: column;
+     }
+     .burger{
+        display: flex;
+        justify-content: left;
+        gap: 40px;
+         }
+         .ocean>input{
+                  border-radius: 20px;
+                  border: none;
+                  background: whitesmoke;
+                  width: 200px;
+                 padding: 10px;
+             }
+        .kalam{
+            margin-top: 40px;
+            background: orange;
+            border: none;
+            border-radius: 10px;
+            padding: 10px;
+            width:150px;
+        }
+        .kalam>span{
+            border-radius: 15px;
+            background: white;
+           border-radius: 10px;
+           padding: 5px 10px;
+        }
+        .front{
+            margin-top: 30px;
+            height: 300px;
+            width: 1000px;
+            margin-left: 130px;
+        }
+        .yes{
+            margin-top: 200px;
+        margin-left: 60px;
+
+        }
+        .cap{
+            border: 10px solid whitesmoke;
+            width: 200px;
+            border-radius: 20px;
+            padding: 20px;
+            height: 30vh;
+            margin-top: 10px;
+            display: flex;
+        }
+        .internet{
+            margin-top: 20px;
+            margin-right: 20px;
+            background-color: orange;
+           margin-bottom: 125px;
+           padding: 10px;
+          
+        }
+        .land{
+            border: 10px solid whitesmoke;
+             height:30vh;
+            border-radius: 20px;
+            margin-top: 10px;
+            padding: 20px;
+            width: 200px;
+            display: flex;
+        }
+        .plane{
+            display: flex;
+            margin-left: 60px;
+            align-items: flex-start;
+            gap: 10px;
+        }
+        .shirt, .t-shirt{
+             border: 10px solid whitesmoke;
+             height:30vh;
+            border-radius: 20px;
+            margin-top: 10px;
+            padding: 20px;
+            width: 200px;
+            display: flex;
+        }
+        .men{
+             display: flex;
+    
+            align-items: flex-start;
+            gap: 10px;
+            margin-left: 60px;
+        }
+        .run{
+    position: absolute;
+ }
+ .paper{
+            text-align: center;         
+            }
+   .fast{
+    position: relative;
+    text-align: center;
+    color: aliceblue;
+}  
+    .wow{
+    border: 4px solid orange;
+    border-radius: 50px;
+    padding: 10px;
+    background-color: white;
+}
+   .hero>ul>li{
+    list-style-type: circle;
+}
+
+.madan{
+                background-color: blue;
+                height: 400px;
+                margin-top: 200px;   
+               
+}
+     
+ .corner{
+                margin-right: 1000px;
+                margin-bottom: 600px;          
+ }        
+ .brown{
+                margin-left: 10px;
+                color: white;
+                margin-top: -550px;
+}
+.all{
+                display: flex;
+                justify-content: flex-end;
+                gap:5px;
+                margin-top: -350px;
+                position: relative;
+                color: aliceblue;              
+ }
+ .air{
+                margin-left: 100px;
+                padding: 20px;
+                 margin-top: 10px;
+                 gap: 5px;
+ }
+ .hero{
+                font-size: xx-large;
+ }
+ .boys{
+
+    margin-left: 230px;
+    top:20px;
+
+ }
+ .girls{
+    border: 1px solid whitesmoke;
+    margin-right: 900px;
+    margin-top: 95px;
+    margin-left: 230px;
+    background: white;
+
+   padding: 20px;
+   border-radius: 30px;
+   height: 70px;
+ }
+    </style>
+
+        
+        
+ </style>
+</head>
+<body>
+    <header one>
+        <nav>
+        <img src="Assets/css/images/logo1.png" height="80px" width="100px">
+        <ul>
+            <li><a style="color: orange;">Home</a></li>
+            <li><a href="services.html">services</a></li>
+            <li><a href="projects.html">projects</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button><span>Free consultation </span></button>
+        </nav>
+        <div class="images">
+            <img src="Assets/css/images/pr2.png" width="1300px" height="400px">
+        </div>
+        
+        <div class="pictures">
+            <h2 style="color: orange;">Let's Build Something Great Together</h2>
+            <p style="color: white;">Have a projrct in mind? Get in touch with BluePeak Infra & construction today, Our experts are ready to guide you<br> from planning to completiion.
+        </div>
+        </header>
+            <header>
+
+            <div class="yes">
+
+            <h3 style="color: black;"> we r to <span style="color: yellow;"> help</span> <br> <span style="color: yellow;">anytime</span> </h3>
+            </div>
+
+            <div class="plane">
+            <div class="cap">
+                <p class="internet"><i class="bi bi-geo-alt"></i></p>
+            <h3>Office adresss BluePeak Infra & <br>construction <br>chennai Tamilnadu Indai</h3>
+            </div>
+            <div class="land">
+               <div> <p class="internet"><i class="bi bi-telephone"></i></p></div>
+              <div>  <h3>phone number</h3>
+                <h4>+1(555) 1234 567</h4>
+                <h4>+1(555) 9876 543</h4>
+                </div>
+            </div>
+        </header>
+        <header>
+            <div class="men">
+            <div class="shirt">
+                <div>
+                     <p class="internet"><i class="bi bi-shield-check"></i></p>
+                </div>
+                <div>
+                <h3>Email Address</h3>
+                <h3>Infoblue peak.com</h3>
+                <h3>support@blue peak.com</h3>
+                </div>
+            </div>
+                 <div class="t-shirt">
+                <div>
+                 <p class="internet"><i class="bi bi-clock"></i></p>
+                </div>
+                <div>
+                <h3>Business Hours</h3>
+                <h3>Monday:8am -9pm</h3>
+                <h4>saturday:9am-5pm</h4>
+                <h4>sunday:closed</h4>
+                </div>
+            </div>
+        </header>
+
+        <header>
+          <div class="form">
+            <h1 style="text-align: center;">Send Us a Message</h1>
+            <form>
+                <div class="burger">
+                   <div class="ocean">
+                    <label>Name</label>
+                    <input type="text" placeholder="Name">
+                    </div>
+                    <div class="ocean">
+                    <label>Email Address</label>
+                    <input type="text" placeholder="Enter Email Address">
+                </div>
+                </div>
+                <div class="burger">
+                <div class="ocean">
+                    <label>Phone Number</label>
+                    <input type="text" placeholder=" Phone Number">
+                   </div>
+                   <div class="ocean">
+                    <label>Project Type</label>
+               <select>
+                <option>Select type</option>
+                   <option>Residential</option>
+                   <option>Commercial</option>
+                   </select>
+                </div>
+                </div>
+                <div class="ocean">
+                    <label>Location</label>
+                    <select>
+                        <option>Select type</option>                       
+                        <option>Chennai</option>
+                        <option>hyderbad</option>
+                    </select>
+                    <label style="margin-top: 15px;">Message</label>
+                    <textarea placeholder="Enter your message"></textarea>
+                </div>
+                <button class="kalam"><span>Send Message</span></button>
+            </form>
+        </div>
+        </header>
+        <header>
+            <div class="boys">
+                <img src="Assets/css/images/map.png" height="450px" width="700px">
+            </div>
+    
+        </header>
+<header>
+            <div class="run">
+                <img src="Assets/css/images/c15.png" height="400" width="1350">
+            </div>
+           </header>
+           <header>
+            <div class="paper">
+            <div class="fast">
+                <h2>Ready To Transform You <br> <span style="color: yellow;">Construction Project </span></h2>
+                
+            <p> join hundreds of sucessful built project built with the premium materials, guiandance and,<br>unmatched reliability. get started in minutes with our streamlined process.</p>
+            <button class="wow"> free consultation</button>
+
+            <nav class="hero">
+                <ul>
+                    <li>ISO certified</li>
+                    <li>Quality assured</li>
+                    <li>trusted parter</li>
+
+                </ul>
+            </nav>
+            </div> 
+        </header>
+        <header fourteen>
+                <div class="madan">
+
+                <nav class="corner">
+                <img src="Assets/css/images/logo1.png" height="120px" width="200px">
+                </nav>
+                <p class="brown">Premium construction materials with guaranteed <br>quality price protection and 24/7 support <br> for your project</p>
+                </div>
+           
+            <div class="all">
+            <div class="air">
+                    <h3>Quick Links</h3>
+                    <h3>services</h3>
+                    <h3>Project</h3>
+                    <h3>Contact</h3>
+                </div>
+          <div class="air">
+                    <h3>Our Residential</h3>
+                    <h3>Commerical Construction</h3>
+                    <h3>Maintain services</h3>
+                    <h3>Interior planning & Designing</h3>
+                    <h3>Rennoation & Modelling</h3>
+                    <h3>Architectural plans & Approval</h3>
+                </div>
+           <div class="air">
+                    <h3>Contact Us</h3>
+                    <h3><i style="color: yellow;" class="bi bi-geo-alt"></i>   123 construction avenue building district<br>city 12345</h3>
+                    <h3><i style="color:yellow;"class="bi bi-telephone"></i>   056788889</h3>
+                    <h3><i style="color: yellow;" class="bi bi-envelope"></i>   info@supportconstruction.com</h3>
+                </div>
+                  </div>
+        </header>   
+           
+           
+
+</body>
+</html>
+        
